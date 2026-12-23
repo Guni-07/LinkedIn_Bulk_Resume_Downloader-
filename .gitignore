@@ -1,0 +1,23 @@
+# Private settings
+.env
+.env.*
+!.env.example
+
+# Applicants' personal data
+downloads/
+resumes/
+linkedin-resumes/
+*.pdf
+*.doc
+*.docx
+*.crdownload
+
+# Chrome profile (contains a logged-in LinkedIn session)
+chrome-profile/
+chrome_profile/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
